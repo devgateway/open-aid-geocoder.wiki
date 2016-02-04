@@ -49,14 +49,20 @@ API
 The API provides set of endpoint exposed over HTTP protocol using Javascript Object Notation (JSON).
 Each endpoint should follow a standard implementation, please refer to https://github.com/WhiteHouse/api-standards. 
 
-##Project List
+####Project List
 * URL: /projects 
 * HTTP Method: GET,
 * Content Type: 'application/json'
-* Returns: An array of projects
+* Returns: The total records counts and and an array of projects.
+* Parameters:
+ * f:String _Text to search_
+ * withloc: Boolean, _Specify locations filters, true to filter only projects having locations field false for the opposite logic, keep it empty to disable this filter_
+ * sort: String _Specify the sort field_
+ * order: Numeric _1 or -1 to specify an ascending or descending sort respectively._
+ * skip: Numeric __Specify number of documents to skip._
+ * limit: Numeric _Specify the maximum number of documents to return_
 ``
 e.g:
-
 
 ```
 {
