@@ -1,6 +1,6 @@
 Open Aid Geocoder
 =====================
-This tools allow users to attach geographical information to existing aid projects. 
+This tool allows users to attach geographical information to existing aid projects in an aid information management system (AIMS). 
  The project supports 
 * Hot reloading React components;
 * Error handling inside component `render()` function;
@@ -33,7 +33,7 @@ Run gulp deploy to push dist folder into gh_pages branch
 
 API
 =====================
-The API provides set of endpoint exposed over HTTP protocol using Javascript Object Notation (JSON).
+The API provides a set of endpoints exposed over HTTP protocol using Javascript Object Notation (JSON).
 Each endpoint should follow a standard implementation, please refer to https://github.com/WhiteHouse/api-standards. 
 
 ####Project search
@@ -196,10 +196,10 @@ Provide access to project information by passing a project id parameter.
  * id: `Numeric`_Project id_
 * Post Data:` Project Document`.
 
-> _The tool only updates the locations array by  adding new coded locations or updating exiting ones._
+> _The tool only updates the locations array by adding new coded locations or updating exiting ones.
 
-> If an existing locations has been updated, the new values are set to the location properties,an additional status field is added indicating the status is UPDATED.
+> If an existing location has been updated, the new values are set to the location properties, and an additional status field is added indicating the status is UPDATED.
 
-> If existing locations has been deleted a status field is added indicating the status is DELETED.
+> If an existing location has been deleted a status field is added indicating the status is DELETED.
 
-> If a new locations is has been added the new locations status field is set to NEW.
+> If a new location has been added the status field is set to NEW.
