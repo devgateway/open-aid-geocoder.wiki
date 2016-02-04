@@ -36,12 +36,14 @@ API
 The API provides set of endpoint exposed over HTTP protocol using Javascript Object Notation (JSON).
 Each endpoint should follow a standard implementation, please refer to https://github.com/WhiteHouse/api-standards. 
 
-####Project List
+####Project search
+Perform project search across the database. 
+
 * URL: /projects 
 * HTTP Method: GET,
 * Content Type: 'application/json'
 * Returns: The total records counts and and an array of projects.
-* Parameters:
+* Query string parameters:
  * f: `String `_Text to search_
  * withloc: `Boolean`, _Specify locations filters, true to filter only projects having locations field false for the opposite logic, keep it empty to disable this filter_
  * sort: `String `_Specify the sort field_
@@ -53,7 +55,7 @@ Each endpoint should follow a standard implementation, please refer to https://g
 
 ```
 {
-  "count":10,
+  "count":3,
   "projects":[
     {
       "project_id":2390082,
@@ -120,6 +122,67 @@ Each endpoint should follow a standard implementation, please refer to https://g
           }
         }
       ]
+    }
+  ]
+}
+```
+
+
+####Project details
+Return the full project document.
+
+* URL: /project/{id} 
+* HTTP Method: GET,
+* Content Type: 'application/json'
+* Returns: Project Document.
+* URL Parameters:
+ * id: `Numeric`_Project id_
+* e.g:
+
+```
+{
+  "project_id":635642,
+  "title":"Cashew Rehabilitation Project",
+  "long_description":"The objective of the project is to increase the production of raw cashew nuts ...",
+  "country":{
+    "id":110593497,
+    "name":"Mozambique",
+    "iso3":"MOZ"
+  },
+  "locations":[
+    {
+      "name":"Provincia de Manica",
+      "id":112211328,
+      "description":"The location is within a first order administrative division (ADM1), such as a province, state or governorate, but the location within the ADM1 is unknown.",
+      "activityDescription":"To (a) increase the number and raise the quality of graduates at the undergraduate and graduate levels",
+      "country":{
+        "ISO2":"MZ",
+        "ISO3":"MOZ",
+        "name":"Mozambique"
+      },
+      "admin1":{
+        "id":2115,
+        "name":"Manica"
+      },
+      "geometry":{
+        "type":"Point",
+        "coordinates":[
+          33.5,
+          -19
+        ]
+      },
+      "featureDesignation":{
+        "code":"PPL",
+        "name":"populated place"
+      },
+      "locationClass":{
+        "code":"2",
+        "name":"Populated Place"
+      },
+      "exactness":{
+        "code":"1",
+        "name":"Exact"
+      }
     }
   ]
 }
