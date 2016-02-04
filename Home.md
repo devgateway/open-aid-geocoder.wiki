@@ -63,76 +63,75 @@ Each endpoint should follow a standard implementation, please refer to https://g
  * limit: `Numeric `_Specify the maximum number of documents to return_
 
 * e.g:
-``
-{
-  "count":10,
-  "projects":[
-    {
-      "project_id":2390082,
-      "title":"BPD Institutional Support Study (Grant)",
-      "long_description":"Will be used to finance the entire foreign exchange cost of the study.....",
-      "country":{
-        "id":110593497,
-        "name":"Mozambique",
-        "iso3":"MOZ"
-      }
-    },
-    {
-      "project_id":2165211,
-      "title":"Beira Corridor Health Project",
-      "long_description":"The ADF loan will be used to finance 90 per cent of the total cost of the project while the remaining 10 per cent will be provided by the Government of Mozambique.",
-      "country":{
-        "id":110593497,
-        "name":"Mozambique",
-        "iso3":"MOZ"
-      }
-    },
-    {
-      "project_id":635642,
-      "title":"Cashew Rehabilitation Project",
-      "long_description":"The objective of the project is to increase the production of raw cashew nuts ...",
-      "country":{
-        "id":110593497,
-        "name":"Mozambique",
-        "iso3":"MOZ"
-      },
-      "locations":[
-        {
-          "name":"Provincia de Manica",
-          "id":112211328,
-          "description":"The location is within a first order administrative division (ADM1), such as a province, state or governorate, but the location within the ADM1 is unknown.",
-          "activityDescription":"To (a) increase the number and raise the quality of graduates at the undergraduate and graduate levels",
-          "country":{
-            "ISO2":"MZ",
-            "ISO3":"MOZ",
-            "name":"Mozambique"
-          },
-          "admin1":{
-            "id":2115,
-            "name":"Manica"
-          },
-          "geometry":{
-            "type":"Point",
-            "coordinates":[
-              33.5,
-              -19
-            ]
-          },
-          "featureDesignation":{
-            "code":"PPL",
-            "name":"populated place"
-          },
-          "locationClass":{
-            "code":"2",
-            "name":"Populated Place"
-          },
-          "exactness":{
-            "code":"1",
-            "name":"Exact"
-          }
-        }
-      ]
-    }
-  ]
-}
-``
+
+`{`
+  `"count":10,`
+  `"projects":[`
+    `{`
+      `"project_id":2390082,`
+      `"title":"BPD Institutional Support Study (Grant)",`
+      `"long_description":"Will be used to finance the entire foreign exchange cost of the study.....",`
+      `"country":{`
+        `"id":110593497,`
+        `"name":"Mozambique",`
+        `"iso3":"MOZ"`
+      `}`
+    `},`
+    `{`
+      `"project_id":2165211,`
+      `"title":"Beira Corridor Health Project",`
+      `"long_description":"The ADF loan will be used to finance 90 per cent of the total cost of the project while the remaining 10 per cent will be provided by the Government of Mozambique.",`
+      `"country":{`
+        `"id":110593497,`
+        `"name":"Mozambique",`
+        `"iso3":"MOZ"`
+      `}`
+    `},`
+    `{`
+      `"project_id":635642,`
+      `"title":"Cashew Rehabilitation Project",`
+      `"long_description":"The objective of the project is to increase the production of raw cashew nuts ...",`
+      `"country":{`
+        `"id":110593497,`
+        `"name":"Mozambique",`
+        `"iso3":"MOZ"`
+      `},`
+      `"locations":[`
+        `{`
+          `"name":"Provincia de Manica",`
+          `"id":112211328,`
+          `"description":"The location is within a first order administrative division (ADM1), such as a province, state or governorate, but the location within the ADM1 is unknown.",`
+          `"activityDescription":"To (a) increase the number and raise the quality of graduates at the undergraduate and graduate levels",`
+          `"country":{`
+            `"ISO2":"MZ",`
+            `"ISO3":"MOZ",`
+            `"name":"Mozambique"`
+          `},`
+          `"admin1":{`
+            `"id":2115,`
+            `"name":"Manica"`
+          `},`
+          `"geometry":{`
+            `"type":"Point",`
+            `"coordinates":[`
+              `33.5,`
+              `-19`
+            `]`
+          `},`
+          `"featureDesignation":{`
+            `"code":"PPL",`
+            `"name":"populated place"`
+          `},`
+          `"locationClass":{`
+            `"code":"2",`
+            `"name":"Populated Place"`
+          `},`
+          `"exactness":{`
+            `"code":"1",`
+            `"name":"Exact"`
+          `}`
+        `}`
+      `]`
+    `}`
+  `]`
+`}`
