@@ -1,2 +1,1 @@
-
-***
+Do not hesitate to contact us http://developmentgateway.org
