@@ -203,3 +203,16 @@ Provide access to project information by passing a project id parameter.
 > If an existing location has been deleted a status field is added indicating the status is DELETED.
 
 > If a new location has been added the status field is set to NEW.
+
+##Security 
+###Existing Server Side Applications
+This application has been created with the purpose of being embedded in an existing web system, the existing system responsible to host the geocoder should provide the security context.
+###REST Client 
+The application doesn't implement any access control/authorization pattern. If this application will be used as a REST client the access control/authorization features should be implemented.
+#####Notes
+The API provided with the tool should be used only for development purpose.
+ 
+
+
+ 
+   
