@@ -45,7 +45,7 @@ Perform project search across the database.
 * Returns: The total records counts and and an array of projects.
 * Query string parameters:
  * f: `String `_Text to search_
- * withloc: `Boolean`, _Specify locations filters, true to filter only projects having locations field false for the opposite logic, keep it empty to disable this filter_
+ * withloc: `Boolean`, _Specify locations filters, true to filter only projects having locations field or false for the opposite logic, keep it empty to disable this filter_
  * sort: `String `_Specify the sort field_
  * order: `Numeric `_1 or -1 to specify an ascending or descending sort respectively._
  * skip: `Numeric `__Specify number of documents to skip._
