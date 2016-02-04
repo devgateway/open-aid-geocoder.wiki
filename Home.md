@@ -2,9 +2,9 @@ Open Aid Geocoder
 =====================
 This tools allow users to attach geographical information to existing aid projects. 
  The project supports 
-* hot reloading React components;
-* error handling inside component `render()` function;
-* error handling for syntax errors 
+* Hot reloading React components;
+* Error handling inside component `render()` function;
+* Error handling for syntax errors 
 
 ## Demo
  http://devgateway.github.io/open-aid-geocoder
@@ -51,7 +51,7 @@ Perform project search across the database.
  * skip: `Numeric `__Specify number of documents to skip._
  * limit: `Numeric `_Specify the maximum number of documents to return_
 
-* e.g:
+* e.g.:
 
 ```
 {
@@ -129,15 +129,14 @@ Perform project search across the database.
 
 
 ####Project details
-Return the full project document.
-
+Provide access to project information by passing a project id parameter.
 * URL: /project/{id} 
 * HTTP Method: GET,
 * Content Type: 'application/json'
 * Returns: Project Document.
 * URL Parameters:
  * id: `Numeric`_Project id_
-* e.g:
+* e.g.:
 
 ```
 {
@@ -187,3 +186,20 @@ Return the full project document.
   ]
 }
 ```
+
+####Update Project
+ Updates the project information with the latest changes performed by the Geocoder tool.
+* URL: /project/{id} 
+* HTTP Method: POST,
+* Content Type: 'application/json'
+* URL Parameters:
+ * id: `Numeric`_Project id_
+* Post Data: Project Document.
+
+> _The tool only updates the locations array by  adding new coded locations or updating exiting ones._
+
+> If an existing locations has been updated, the new values are set to the location properties,an additional status field is added indicating the status is UPDATED.
+
+> If existing locations has been deleted a status field is added indicating the status is DELETED.
+
+> If a new locations is has been added the new locations status field is set to NEW.
