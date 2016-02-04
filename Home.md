@@ -194,7 +194,7 @@ Provide access to project information by passing a project id parameter.
 * Content Type: 'application/json'
 * URL Parameters:
  * id: `Numeric`_Project id_
-* Post Data: Project Document.
+* Post Data:` Project Document`.
 
 > _The tool only updates the locations array by  adding new coded locations or updating exiting ones._
 
