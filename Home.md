@@ -61,10 +61,9 @@ Each endpoint should follow a standard implementation, please refer to https://g
  * order: `Numeric `_1 or -1 to specify an ascending or descending sort respectively._
  * skip: `Numeric `__Specify number of documents to skip._
  * limit: `Numeric `_Specify the maximum number of documents to return_
-``
-e.g:
 
-```
+* e.g:
+``
 {
   "count":10,
   "projects":[
@@ -136,4 +135,4 @@ e.g:
     }
   ]
 }
-```
+``
