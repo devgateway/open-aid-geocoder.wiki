@@ -49,11 +49,11 @@ API
 The API provides set of endpoint exposed over HTTP protocol using Javascript Object Notation (JSON).
 Each endpoint should follow a standard implementation, please refer to https://github.com/WhiteHouse/api-standards. 
 
-Project List
-URL: /projects 
-HTTP Method: GET,
-Content Type: 'application/json'
-Returns An array of projects
+##Project List
+* URL: /projects 
+* HTTP Method: GET,
+* Content Type: 'application/json'
+* Returns: An array of projects
 ``
 e.g:
 
@@ -131,4 +131,3 @@ e.g:
   ]
 }
 ```
-
