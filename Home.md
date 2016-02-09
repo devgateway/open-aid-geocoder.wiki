@@ -214,5 +214,46 @@ The API provided with the tool should be used only for development purpose.
  
 
 
- 
+
+Integration
+=====================
+Open Aid Geocoder is a javascript based application. Integrating the tool within an existing system should be very straightforward.
+
+##### Get the tool.
+```
+	git clone https://github.com/devgateway/open-aid-geocoder.git
+	cd open-aid-geocoder
+	npm install gulp –G
+	npm install 
+	gulp build-prod
+```
+ The distributable version of the tool will be located under the dist folder.
+
+##### Copy files 
+Copy the “dis”t folder into your system path. 
+
+##### Add a new web page.
+Add a new web page within you system with the following html code.
+``` 
+<html>
+  <head>
+    <title>Geocoder</title>
+  	
+  <link href="/PATH_TO_GEOCODER_DIST_FOLDER/main.css" rel="stylesheet"></head>
+  <body>
+    <div id='root'> </div>
    
+  <script src="/PATH_TO_GEOCODER_DIST_FOLDER/bundle.js"></script></body>
+</html>
+```
+
+##### Configure 
+A default configuration file is provided and can be found under dist/conf folder. 
+The conf folder path should  be relative to the html web page.
+   
+##### Connect 
+The existing system should provide two JSON based endpoints, pelase read the API section. 
+The following configuration parameters should be updated in order to get the tool using the the end-points
+```
+ "PROJECT_LIST_END_POINT": "URL_TO_PROJECT_SEARCH_END_POINR",
+ "PROJECT_END_POINT": URL_TO_PROJECT__END_POINR"```
