@@ -219,7 +219,7 @@ Integration
 =====================
 Open Aid Geocoder is a javascript based application. Integrating the tool within an existing system should be very straightforward.
 
-##### Get the tool.
+#####Get the tool.
 ```
 	git clone https://github.com/devgateway/open-aid-geocoder.git
 	cd open-aid-geocoder
@@ -229,10 +229,10 @@ Open Aid Geocoder is a javascript based application. Integrating the tool within
 ```
  The distributable version of the tool will be located under the dist folder.
 
-##### Copy files 
+#####Copy files. 
 Copy the “dis”t folder into your system path. 
 
-##### Add a new web page.
+#####Add a new web page.
 Add a new web page within you system with the following html code.
 ``` 
 <html>
@@ -247,11 +247,11 @@ Add a new web page within you system with the following html code.
 </html>
 ```
 
-##### Configure 
+#####Configure. 
 A default configuration file is provided and can be found under dist/conf folder. 
 The conf folder path should  be relative to the html web page.
    
-##### Connect 
+#####Connect. 
 The existing system should provide two JSON based endpoints, pelase read the API section. 
 The following configuration parameters should be updated in order to get the tool using the the end-points
 ```
