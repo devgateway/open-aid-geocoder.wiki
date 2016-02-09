@@ -217,7 +217,7 @@ The API provided with the tool should be used only for development purpose.
 
 Integration
 =====================
-Open Aid Geocoder is a javascript based application. Integrating the tool within an existing system should be very straightforward.
+Open Aid Geocoder is a javascript-based application. The process for integrating the tool within an existing system will vary depending on the nature of the system to be integrated with, but the below outlines a general process.
 
 #####Get the tool.
 ```
@@ -249,12 +249,12 @@ Add a new web page within you system with the following html code.
 
 #####Configure.
 A default configuration file is provided and can be found under dist/conf folder. 
-_Some of the configuration values are based on the environment, the system decides if environment is production or development base don the location URL, if it is localhost development values are used._
-_The conf folder path should  be located in the same path of the new web page_.
+_Some of the configuration values are based on the environment, the system decides if the environment is production or development based on the location URL. If the location URL is localhost development values are used._
+_The conf folder path should be located in the same path of the new web page_.
    
 #####Connect. 
-The existing system should provide two JSON based endpoints, pelase read the API section. 
-The following configuration parameters should be updated in order to get the tool using the the end-points
+The existing system should provide two JSON based endpoints, please read the API section for more info. 
+The following configuration parameters should be updated in order to allow the tool to use the end-points
 ```
  "API_BASE_URL":"BASE_END_POINTS_URL",
  "PROJECT_LIST_END_POINT": "URL_TO_PROJECT_SEARCH_END_POINT",
