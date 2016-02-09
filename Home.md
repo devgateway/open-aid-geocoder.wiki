@@ -247,13 +247,15 @@ Add a new web page within you system with the following html code.
 </html>
 ```
 
-#####Configure. 
+#####Configure.
 A default configuration file is provided and can be found under dist/conf folder. 
-The conf folder path should  be relative to the html web page.
+_Some of the configuration values are based on the environment, the system decides if environment is production or development base don the location URL, if it is localhost development values are used._
+_The conf folder path should  be located in the same path of the new web page_.
    
 #####Connect. 
 The existing system should provide two JSON based endpoints, pelase read the API section. 
 The following configuration parameters should be updated in order to get the tool using the the end-points
 ```
- "PROJECT_LIST_END_POINT": "URL_TO_PROJECT_SEARCH_END_POINR",
- "PROJECT_END_POINT": URL_TO_PROJECT__END_POINR"```
+ "API_BASE_URL":"BASE_END_POINTS_URL",
+ "PROJECT_LIST_END_POINT": "URL_TO_PROJECT_SEARCH_END_POINT",
+ "PROJECT_END_POINT": URL_TO_PROJECT__END_POINT"```
