@@ -1,1 +1,1 @@
-Do not hesitate to contact us http://developmentgateway.org
+Do not hesitate to contact us http://developmentgateway.org or info@developmentgateway.org
