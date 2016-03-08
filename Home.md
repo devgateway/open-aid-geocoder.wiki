@@ -258,8 +258,9 @@ The following configuration parameters should be updated in order to allow the t
 ```
  "API_BASE_URL":"BASE_END_POINTS_URL",
  "PROJECT_LIST_END_POINT": "URL_TO_PROJECT_SEARCH_END_POINT",
- "PROJECT_END_POINT": URL_TO_PROJECT__END_POINT"```
+ "PROJECT_END_POINT": URL_TO_PROJECT__END_POINT"
 
+```
 
 License
 =====================
